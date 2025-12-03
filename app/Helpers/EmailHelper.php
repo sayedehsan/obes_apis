@@ -50,13 +50,6 @@ class EmailHelper
                 ]
             ]
         ];
-        // SendGrid API headers
-        // OB // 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
-        /*
-         $headers = [
-            'Authorization: Bearer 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',
-            'Content-Type: application/json'
-        ]; */
 
         $headers = [
             'Authorization: Bearer ' . env('MAIL_PASSWORD'),
@@ -125,10 +118,8 @@ class EmailHelper
             ]
 
         ];
-        // SendGrid API headers
-        // OB // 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
         $headers = [
-            'Authorization: Bearer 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',
+            'Authorization: Bearer ' . env('MAIL_PASSWORD'),
             'Content-Type: application/json'
         ];
 
@@ -194,10 +185,9 @@ class EmailHelper
             ]
 
         ];
-        // SendGrid API headers
-        // OB // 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
+       
         $headers = [
-            'Authorization: Bearer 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',
+            'Authorization: Bearer ' . env('MAIL_PASSWORD'),
             'Content-Type: application/json'
         ];
 
