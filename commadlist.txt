@@ -1,0 +1,16 @@
+pdf:
+    composer require barryvdh/laravel-dompdf
+    php artisan vendor:publish --provider="Barryvdh\DomPDF\ServiceProvider"
+
+
+migration for qansjson:
+php artisan migrate:refresh --path=database/migrations/2025_05_20_194816_create_qansjsons_table.php
+
+
+migration for ques indi:
+php artisan migrate:refresh --path=database/migrations/2025_05_20_195715_create_qans_indis_table.php
+
+
+Xls :
+
+composer require maatwebsite/excel
