@@ -15,6 +15,7 @@ class EmailHelper
      * @param string $pdfContent (raw PDF data)
      * @return void
      */
+    
     public static function sendWelcomeEmailWithPdf($toEmail, $user, $pdfContent)
     {
         // Render the Blade view as HTML for the email body
